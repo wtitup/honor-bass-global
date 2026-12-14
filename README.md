@@ -25,7 +25,7 @@
 
 ## 一、已确证的链路
 
-测试机型：荣耀 GT Pro（BKQ-AN90）/ MagicOS 10.0.0.120 / Android 16。
+测试机型：荣耀 Magic8 Pro（BKQ-AN90）/ MagicOS 10.0.0.120 / Android 16。
 
 ```
 设置 > 声音和振动 > 音质和音效 > 外放音效 > 尊享低音
@@ -124,7 +124,7 @@ su -c sh /data/adb/honor_bass/bin/revert.sh    # 回滚
 
 ## 五、兼容性
 
-仅在 GT Pro / MagicOS 10 上验证。其他机型：
+仅在 Magic8 Pro（BKQ-AN90）/ MagicOS 10 上验证。其他机型：
 
 - 如果 `/odm/etc/audio/hw_sound_effect_config.xml` 不存在，模块会记录"不支持"并跳过，不会乱动系统；
 - 跑一次 `probe.sh` 就能看出来你的机器是不是同一套实现。

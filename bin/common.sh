@@ -9,7 +9,7 @@ HNB_LOGS=$HNB_DIR/logs
 HNB_LOG=$HNB_LOGS/module.log
 HNB_BAK=$HNB_DIR/backup
 
-# 白名单 XML（荣耀 GT Pro / MagicOS 10 实测路径）
+# 白名单 XML（荣耀 Magic8 Pro / MagicOS 10 实测路径）
 HNB_XML_TARGET=/odm/etc/audio/hw_sound_effect_config.xml
 HNB_XML_STOCK=$HNB_DIR/stock/hw_sound_effect_config.xml
 HNB_XML_BUILD=$HNB_DIR/build/hw_sound_effect_config.xml
@@ -155,7 +155,7 @@ hb_pkg_list() {
 # ------------------------------------------------------------
 # ★ 核心：尊享低音白名单 XML
 #
-# 实测（GT Pro / MagicOS 10.0.0.120）：
+# 实测（荣耀 Magic8 Pro / MagicOS 10.0.0.120）：
 #   /system/lib64/libaudioflinger.honor.so
 #     -> HonorAudioFlinger::InitBassSoundEffectWhiteList()
 #     -> 解析 /odm/etc/audio/hw_sound_effect_config.xml
