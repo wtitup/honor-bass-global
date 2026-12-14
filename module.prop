@@ -1,0 +1,6 @@
+id=honor_bass_global
+name=荣耀尊享低音·全局
+version=v2.3.1
+versionCode=20301
+author=DSH
+description=把荣耀「尊享低音」从按应用白名单放开为全局：默认全机应用全开，新装应用自动纳入，并隐藏「支援的應用程式」入口。含覆盖率自检、A/B 开关与原厂备份回滚。
